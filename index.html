@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #ffdde1;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 80px;
+            font-size: 3rem;
+            color: #ff2e63;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #ff2e63; }
+            to { text-shadow: 0 0 25px #ff2e63; }
+        }
+
+        .message {
+            width: 70%;
+            margin: 0 auto;
+            margin-top: 30px;
+            text-align: center;
+            font-size: 1.3rem;
+            color: #222;
+            background: rgba(255,255,255,0.7);
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .balloon {
+            position: absolute;
+            bottom: -150px;
+            width: 60px;
+            height: 80px;
+            border-radius: 50%;
+            background: pink;
+            animation: rise 8s infinite ease-in;
+        }
+
+        @keyframes rise {
+            0% { bottom: -150px; opacity: 0; }
+            10% { opacity: 1; }
+            100% { bottom: 110%; opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Happy Birthday My HIMUU🥹❤️</h1>
+
+    <div class="message">
+        Today isn’t just your birthday — it’s the day the world was blessed with someone truly extraordinary. 💖 Every smile of yours makes my world brighter, every laugh makes my heart lighter, and every moment with you feels like magic. ✨ I’m grateful for you every single day, and I hope your birthday is filled with all the love, joy, and beauty you bring into my life. ❤️🎂
+
+               
+----------you're Aadarsh😎
+    </div>
+
+    <script>
+        function createBalloon() {
+            const balloon = document.createElement('div');
+            balloon.classList.add('balloon');
+
+            // Random color
+            balloon.style.background = `hsl(${Math.random() * 360}, 80%, 70%)`;
+
+            // Random horizontal position
+            balloon.style.left = Math.random() * window.innerWidth + 'px';
+
+            // Random animation duration
+            balloon.style.animationDuration = (6 + Math.random() * 4) + 's';
+
+            document.body.appendChild(balloon);
+
+            // Remove balloon after animation
+            setTimeout(() => balloon.remove(), 9000);
+        }
+
+        // Create balloons continuously
+        setInterval(createBalloon, 500);
+    </script>
+</body>
+</html>
